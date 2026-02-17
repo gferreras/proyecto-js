@@ -1,0 +1,41 @@
+/* En css/estilos.css */
+/*
+creando el css para el body.
+*/
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+/*
+creando el css para h1.
+*/
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+/*
+creando el css para button.
+*/
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+
+/*
+creando el css para cuando pasa por encima del button.
+*/
+button:hover {
+    background-color: #45a049;
+}
