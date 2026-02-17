@@ -19,7 +19,7 @@ const miBoton = document.getElementById("miBoton");
 
 miBoton.addEventListener("click", function() {
     // Cambiar texto del botón
-    this.textContent = "¡Hiciste clic!";
+    this.textContent = "¡Hiciste clic una vez!";
    
     // Cambiar color aleatorio del título
     const colores = ["#FF5733", "#33FF57", "#3357FF", "#F333FF"];
